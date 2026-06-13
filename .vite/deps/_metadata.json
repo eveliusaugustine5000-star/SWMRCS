@@ -2,7 +2,20 @@
   "hash": "cb0eef1b",
   "configHash": "4160458d",
   "lockfileHash": "405b510a",
-  "browserHash": "d770b99f",
-  "optimized": {},
+  "browserHash": "439b5c6e",
+  "optimized": {
+    "alpinejs": {
+      "src": "../../node_modules/alpinejs/dist/module.esm.js",
+      "file": "alpinejs.js",
+      "fileHash": "d40b1ef5",
+      "needsInterop": false
+    },
+    "axios": {
+      "src": "../../node_modules/axios/index.js",
+      "file": "axios.js",
+      "fileHash": "d0aeebc1",
+      "needsInterop": false
+    }
+  },
   "chunks": {}
 }
